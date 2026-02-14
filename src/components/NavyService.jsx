@@ -2,6 +2,8 @@ import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import './NavyService.css';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const NavyService = () => {
   const sectionRef = useRef(null);
 
@@ -21,10 +23,10 @@ const NavyService = () => {
   const card4Rotate = useTransform(scrollYProgress, [0, 0.1], [1.5, 1.5]);
 
   const navyPhotos = [
-    { src: '/navy-submarine.jpg', alt: 'Submarine at port' },
-    { src: '/navy-portrait.jpg', alt: 'Navy portrait' },
-    { src: '/about-navy.jpg', alt: 'Navy service' },
-    { src: '/about-welding.png', alt: 'Welding work' },
+    { src: `${BASE_URL}navy-submarine.jpg`, alt: 'Submarine at port' },
+    { src: `${BASE_URL}navy-portrait.jpg`, alt: 'Navy portrait' },
+    { src: `${BASE_URL}about-navy.jpg`, alt: 'Navy service' },
+    { src: `${BASE_URL}about-welding.png`, alt: 'Welding work' },
   ];
 
   const cardRotations = [card1Rotate, card2Rotate, card3Rotate, card4Rotate];
