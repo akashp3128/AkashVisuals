@@ -29,6 +29,13 @@ const Achievements = () => {
       category: 'Athletics',
     },
     {
+      stat: '🏆',
+      label: 'Fantasy Football Champ',
+      description: 'League Champion 2017',
+      icon: '🏈',
+      category: 'Sports',
+    },
+    {
       stat: 'B.S.',
       label: 'Software Engineering',
       description: 'Iowa State University - Full degree while serving',
