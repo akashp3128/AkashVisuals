@@ -314,6 +314,7 @@
 /* Scroll indicator */
 .scroll-indicator {
   position: fixed;
+  pointer-events: none;
   bottom: 40px;
   left: 50%;
   transform: translateX(-50%);
@@ -322,6 +323,15 @@
   align-items: center;
   gap: 12px;
   z-index: 20;
+}
+
+/* Fade in the children so the scroll position still controls the parent's opacity. */
+.scroll-indicator > * {
+  animation: reveal-hint 0.5s 1s backwards;
+}
+
+@keyframes reveal-hint {
+  from { opacity: 0; }
 }
 
 .scroll-indicator span {

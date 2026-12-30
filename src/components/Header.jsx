@@ -16,6 +16,7 @@ const Header = () => {
 
   const navLinks = [
     { name: 'Works', href: '#works' },
+    { name: 'Photos', href: '#photos' },
     { name: 'About', href: '#about' },
     { name: 'Contact', href: '#contact' },
   ];
@@ -51,6 +52,7 @@ const Header = () => {
           className="mobile-menu-btn"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Toggle menu"
+          aria-expanded={isMobileMenuOpen}
         >
           <span className={`hamburger ${isMobileMenuOpen ? 'open' : ''}`}>
             <span></span>

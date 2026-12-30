@@ -150,9 +150,6 @@ const Hero = () => {
       {/* Scroll indicator */}
       <motion.div
         className="scroll-indicator"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1, duration: 0.5 }}
         style={{ opacity: useTransform(scrollYProgress, [0, 0.2], [1, 0]) }}
       >
         <div className="scroll-line"></div>

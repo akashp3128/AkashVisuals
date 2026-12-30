@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion';
 import './Footer.css';
 
 const Footer = () => {
@@ -7,6 +6,7 @@ const Footer = () => {
   const footerLinks = {
     about: [
       { name: 'Works', href: '#works' },
+      { name: 'Photos', href: '#photos' },
       { name: 'About', href: '#about' },
       { name: 'Contact', href: '#contact' },
     ],

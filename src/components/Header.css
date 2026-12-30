@@ -169,6 +169,11 @@
 }
 
 @media (max-width: 768px) {
+  /* Keep the menu's exit animation from interrupting anchor navigation. */
+  html:has(.mobile-menu) {
+    scroll-behavior: auto;
+  }
+
   .header {
     padding: 12px 0;
     padding-top: calc(12px + env(safe-area-inset-top, 0px));

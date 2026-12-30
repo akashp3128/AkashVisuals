@@ -1,0 +1,257 @@
+.photo-journal {
+  --paper: #f7f5f0;
+  --film-yellow: #f5b700;
+  background: var(--paper);
+  border-block: var(--border-medium) solid var(--border-color);
+  scroll-margin-top: calc(76px + env(safe-area-inset-top, 0px));
+  padding: clamp(44px, 4.5vw, 64px) 0;
+}
+
+.film-roll {
+  max-width: 1260px;
+  display: grid;
+  grid-template-columns: minmax(320px, 0.72fr) minmax(0, 1fr);
+  grid-template-areas:
+    ". print"
+    "intro print"
+    "strip print"
+    "link print"
+    ". print";
+  grid-template-rows: 1fr auto auto auto 1fr;
+  column-gap: clamp(36px, 6vw, 88px);
+}
+
+.film-intro {
+  grid-area: intro;
+  align-self: end;
+}
+
+.film-label,
+.film-number {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 700 13px/1.3 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.film-label span {
+  background: var(--film-yellow);
+  border: var(--border-thin) solid;
+  padding: 3px 9px;
+  transform: rotate(-3deg);
+  margin-left: 4px;
+}
+
+.film-intro h2 {
+  margin: 19px 0 14px;
+  font-size: clamp(48px, 6.2vw, 82px);
+}
+
+.film-intro p {
+  max-width: 42ch;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.film-print {
+  grid-area: print;
+  align-self: center;
+  background: white;
+  border: var(--border-medium) solid;
+  box-shadow: var(--panel-shadow-lg);
+}
+
+.film-photo {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: #e5e2dc;
+  touch-action: pan-y pinch-zoom;
+}
+
+.film-print figcaption,
+.film-caption {
+  display: flex;
+  align-items: center;
+}
+
+.film-print figcaption {
+  border-top: var(--border-medium) solid;
+  align-items: stretch;
+}
+
+.film-caption {
+  flex: 1;
+  padding: 6px 16px;
+  gap: 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.film-number {
+  font-size: 12px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  padding-right: 16px;
+  border-right: 2px solid;
+}
+
+.photo-journal button {
+  background: none;
+  color: inherit;
+  border: none;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 44px;
+}
+
+.film-print button {
+  width: 54px;
+  min-height: 50px;
+  border-left: var(--border-thin) solid;
+}
+
+.film-print button:is(:hover, :focus-visible) {
+  background: var(--film-yellow);
+}
+
+/* Perforations run along the top and bottom edges of the contact strip. */
+.film-strip {
+  grid-area: strip;
+  margin-block: 28px;
+  background: #141413;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  padding: 20px 12px;
+  position: relative;
+}
+
+.film-strip::before,
+.film-strip::after {
+  content: '';
+  position: absolute;
+  inset-inline: 10px;
+  height: 6px;
+  background: linear-gradient(90deg, var(--paper) 50%, transparent 50%) 0 0 / 18px 100% round;
+}
+
+.film-strip::before { top: 5px; }
+.film-strip::after { bottom: 5px; }
+
+.film-strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.72;
+  transition: opacity 160ms ease;
+}
+
+.film-strip button[aria-pressed="true"] {
+  outline: 3px solid var(--film-yellow);
+}
+
+.film-strip button:is([aria-pressed="true"], :hover, :focus-visible) img {
+  opacity: 1;
+}
+
+.film-strip button:focus-visible {
+  outline: 3px solid white;
+}
+
+.film-link {
+  grid-area: link;
+  place-self: start;
+  gap: 16px;
+  box-shadow: 4px 4px 0 var(--film-yellow);
+}
+
+@media (max-width: 850px) {
+  .photo-journal {
+    padding: 40px 0;
+  }
+
+  .film-roll {
+    max-width: 630px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "intro" "print" "strip" "link";
+    grid-template-rows: auto;
+    gap: 24px;
+  }
+
+  .film-intro h2 {
+    margin: 12px 0 8px;
+    font-size: clamp(42px, 11vw, 60px);
+  }
+
+  .film-strip {
+    margin-block: 0;
+  }
+
+  .film-intro p {
+    max-width: none;
+    font-size: 15px;
+  }
+
+  .film-print {
+    box-shadow: var(--panel-shadow);
+  }
+}
+
+@media (max-width: 480px) {
+  .photo-journal {
+    padding: 32px 0;
+    border-width: 2px;
+  }
+
+  .film-roll {
+    gap: 20px;
+    padding-inline: 16px;
+  }
+
+  .film-label {
+    font-size: 11px;
+  }
+
+  .film-intro p {
+    font-size: 14px;
+  }
+
+  .film-print,
+  .film-print figcaption {
+    border-width: 2px;
+  }
+
+  .film-print button {
+    width: 46px;
+    min-height: 46px;
+  }
+
+  .film-caption {
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    font-size: 13px;
+    line-height: 1.3;
+    gap: 2px;
+    padding: 6px 12px;
+  }
+
+  .film-number {
+    font-size: 10px;
+    border: 0;
+    color: var(--text-muted);
+  }
+
+  .film-strip {
+    padding-inline: 10px;
+  }
+
+  .film-link {
+    justify-self: stretch;
+    justify-content: center;
+  }
+}
