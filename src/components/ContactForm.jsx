@@ -67,8 +67,7 @@ const ContactForm = () => {
         >
           <h2>Get in Touch</h2>
           <p>
-            Have a project in mind or want to discuss opportunities?
-            I'd love to hear from you.
+            Have a question about a project or a photo? Send me a note.
           </p>
         </motion.div>
 
@@ -127,7 +126,7 @@ const ContactForm = () => {
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="Tell me about your project..."
+                placeholder="Your message"
                 rows="6"
                 required
               />
@@ -192,19 +191,6 @@ const ContactForm = () => {
               <div className="info-content">
                 <h5>Location</h5>
                 <p>Chicago, IL</p>
-              </div>
-            </div>
-
-            <div className="info-card">
-              <div className="info-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                  <circle cx="12" cy="12" r="10" />
-                  <polyline points="12 6 12 12 16 14" />
-                </svg>
-              </div>
-              <div className="info-content">
-                <h5>Availability</h5>
-                <p>Open to opportunities</p>
               </div>
             </div>
 

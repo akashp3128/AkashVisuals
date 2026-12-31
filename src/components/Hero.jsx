@@ -34,9 +34,6 @@ const Hero = () => {
   const subtitlesOpacity = useTransform(scrollYProgress, [0.34, 0.40, 0.50, 0.60], [0, 1, 1, 0]);
   const subtitlesY = useTransform(scrollYProgress, [0.34, 0.40, 0.50, 0.60], [25, 0, 0, -40]);
 
-  const statusOpacity = useTransform(scrollYProgress, [0.36, 0.42, 0.50, 0.60], [0, 1, 1, 0]);
-  const statusY = useTransform(scrollYProgress, [0.36, 0.42, 0.50, 0.60], [25, 0, 0, -40]);
-
   const marqueeOpacity = useTransform(scrollYProgress, [0.38, 0.44, 0.50, 0.60], [0, 1, 1, 0]);
   const marqueeY = useTransform(scrollYProgress, [0.38, 0.44, 0.50, 0.60], [25, 0, 0, -40]);
 
@@ -74,25 +71,11 @@ const Hero = () => {
             }}
           >
             <h5>
-              Software Engineer<br />Chicago, IL
+              Tesla<br />Optimus
             </h5>
             <h5>
               Navy veteran<br />security clearance
             </h5>
-          </motion.div>
-
-          {/* Status badge - fade in after subtitles */}
-          <motion.div
-            className="hero-status"
-            style={{
-              opacity: statusOpacity,
-              y: statusY,
-            }}
-          >
-            <span className="status-badge">
-              <span className="status-dot"></span>
-              Open to Opportunities
-            </span>
           </motion.div>
 
           {/* Tech marquee - fade in last */}

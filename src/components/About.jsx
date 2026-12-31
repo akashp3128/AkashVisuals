@@ -77,15 +77,13 @@ const About = () => {
               }}
             >
               <p>
-                I'm a curious engineer who thrives at the intersection of hardware and software.
-                With 8 years in the U.S. Navy as a Hull Maintenance Technician and a B.S. in
-                Software Engineering from Iowa State University, I bring a unique perspective
-                to every problem I tackle.
+                I work on Optimus at Tesla. I spent eight years in the U.S. Navy as a Hull
+                Maintenance Technician and earned my B.S. in Software Engineering from Iowa
+                State University while serving.
               </p>
               <p>
-                When I'm not writing code, you'll find me snowboarding, playing chess, diving
-                into battle royale games, or exploring the world of finance and crypto. I believe
-                the best engineers are endlessly curious—and I never stop learning.
+                Outside of work, I build personal projects and shoot 35mm film. I also
+                love snowboarding, chess, and battle royale games, and I follow finance and crypto.
               </p>
 
               <motion.div

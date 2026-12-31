@@ -84,9 +84,8 @@ const FeaturedWorks = () => {
             Featured Projects
           </motion.h2>
           <motion.p style={{ opacity: descOpacity, y: descY }}>
-            A showcase of my engineering work—from embedded systems to cloud applications.
-            Each project represents challenges solved and systems built with precision
-            and performance in mind.
+            A few of my personal projects, from a C++ raycasting engine to the
+            Farmhood Fantasy record book.
           </motion.p>
         </div>
 
