@@ -130,10 +130,10 @@
 .hero-subtitles {
   display: flex;
   gap: 40px;
-  align-items: center;
 }
 
 .hero-subtitles h5 {
+  align-content: center;
   color: var(--text-primary);
   line-height: 1.6;
   font-weight: 700;
@@ -149,7 +149,7 @@
 .hero-clients {
   width: 100%;
   max-width: 600px;
-  margin-top: 32px;
+  margin-top: 10px;
   padding: 20px 0;
   border-top: 3px solid #000;
   border-bottom: 3px solid #000;

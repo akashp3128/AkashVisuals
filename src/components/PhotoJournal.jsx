@@ -5,7 +5,7 @@ import './PhotoJournal.css';
 const italy = {
   title: 'Italy on film',
   roll: '01',
-  description: 'I brought a roll of Kodak 35mm to Italy. Here are five favorites, from spritzes on the steps to a garden wedding.',
+  description: 'I brought a roll of Kodak 35mm to Italy. Here are five favorites, from spritzes on the steps to a castle wedding.',
   url: 'https://italy-kodak.apps.grok.bot/',
   total: 37,
   path: `${import.meta.env.BASE_URL}film/italy/`,
@@ -14,7 +14,7 @@ const italy = {
     { id: '13', caption: 'Spritz break', alt: 'Three friends sharing drinks on the stone steps of a sunny piazza' },
     { id: '21', caption: 'Overlooking Rome', alt: 'A traveler between two marble columns looking out over Rome' },
     { id: '27', caption: 'Positano beach', alt: 'Beachgoers below the pastel houses climbing the hillside in Positano' },
-    { id: '34', caption: 'A garden wedding', alt: 'Newlyweds waving to guests beneath flowering trees' },
+    { id: '34', caption: 'A castle wedding', alt: 'Newlyweds waving to guests under string lights at the castle wedding' },
   ],
 };
 

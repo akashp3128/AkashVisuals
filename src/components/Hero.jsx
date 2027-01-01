@@ -71,10 +71,12 @@ const Hero = () => {
             }}
           >
             <h5>
-              Tesla<br />Optimus
+              U.S. Navy Veteran<br />
+              Software Engineer<br />
+              Security Clearance
             </h5>
             <h5>
-              Navy veteran<br />security clearance
+              Tesla<br />Optimus
             </h5>
           </motion.div>
 
