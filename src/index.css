@@ -122,6 +122,11 @@ section {
   position: relative;
 }
 
+/* Keep section headings visible below the fixed navigation on direct links. */
+section[id] {
+  scroll-margin-top: calc(76px + env(safe-area-inset-top, 0px));
+}
+
 /* Manga-style Buttons */
 .btn {
   display: inline-flex;
