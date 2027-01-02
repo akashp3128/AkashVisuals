@@ -6,7 +6,6 @@ import About from './components/About';
 import NavyService from './components/NavyService';
 import FeaturedWorks from './components/FeaturedWorks';
 import PhotoJournal from './components/PhotoJournal';
-import Achievements from './components/Achievements';
 import ContactForm from './components/ContactForm';
 import Footer from './components/Footer';
 
@@ -37,7 +36,6 @@ function App() {
         <NavyService />
         <FeaturedWorks />
         <PhotoJournal />
-        <Achievements />
         <ContactForm />
       </main>
       <Footer />
